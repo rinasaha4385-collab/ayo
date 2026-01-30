@@ -1,0 +1,28 @@
+body { 
+    margin: 0; 
+    background: #fffafa; /* Snow white background */
+    overflow: hidden; 
+    font-family: 'Arial Black', Gadget, sans-serif; 
+}
+
+#text-container { 
+    position: absolute; 
+    top: 35%; 
+    left: 8%; 
+    z-index: 10; 
+}
+
+.birthday-text { 
+    font-size: 4rem; 
+    color: #e63946; 
+    line-height: 1.1;
+    text-shadow: 4px 4px 0px rgba(0,0,0,0.05);
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+#canvas { display: block; }
